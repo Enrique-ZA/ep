@@ -1,0 +1,25 @@
+{
+ "export": "ep-post.ndjson",
+ "export_bytes": 535775692,
+ "declarations": 65906,
+ "by_kind": {
+  "inductive": 1080,
+  "ctor": 1210,
+  "rec": 1082,
+  "def": 12503,
+  "thm": 50021,
+  "axiom": 3,
+  "quot": 4,
+  "opaque": 3
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "unsafe_or_partial": [],
+ "project_declarations": 5406,
+ "cited_declarations": 1194,
+ "cited_unresolved": [],
+ "sorry_axiom_present": false
+}

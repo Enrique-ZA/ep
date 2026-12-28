@@ -1,0 +1,23 @@
+con-leche from $ELAN_HOME/toolchains/leanprover--lean4---v4.36.0-rc2 (--verified)
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: parse done: 63640 fold records — 63632 declarations after the 8 built-in prelude records (8 stream copies of prelude records dropped) t=5.6s (parse 5.6s)
+con-leche: install 0/63640 basis block ConLeche.BasisKind.eqK t=5.6s
+con-leche: install 10000/63640 def OrderIso.instEquivLike t=10.0s
+con-leche: install 20000/63640 theorem ENNReal.lt_iff_exists_rat_btwn t=11.3s
+con-leche: install 30000/63640 theorem Subring.instCompleteLattice._proof_2 t=12.9s
+con-leche: install 40000/63640 def MeasureTheory.setToFun t=15.1s
+con-leche: install 50000/63640 theorem Topology.IsInducing.joinedIn_image t=16.8s
+con-leche: install 60000/63640 theorem _private.Mathlib.MeasureTheory.Function.LpSeminorm.Basic.0.MeasureTheory.eLpNorm'_enorm_rpow._simp_1_2 t=20.7s
+con-leche: install done: 63640/63640 declarations installed, 62540 checks pending t=23.2s (install 17.6s)
+con-leche: check 10000/62540 theorem Set.snd_image_prod_subset t=26.1s
+con-leche: check 20000/62540 theorem sSup_apply t=29.1s
+con-leche: check 30000/62540 definition Balanced t=33.8s
+con-leche: check 40000/62540 theorem MeasureTheory.setIntegral_univ t=41.9s
+con-leche: check 50000/62540 definition MeshFramedCycle.edgeParam t=53.1s
+con-leche: check 60000/62540 theorem ContinuousMap.instNonAssocRingOfIsTopologicalRing._proof_2 t=203.0s
+con-leche: check done: 62540/62540 t=228.2s (check 204.9s)
+con-leche: done: parse 5.6s, install 17.6s, check 204.9s, 6 workers t=228.2s
+con-leche: environment: 66954 constants from 63640 fold records (8 built-in prelude records, 8 stream copies of them dropped)
+con-leche: accepted 63610 declarations (--verified)
+wall 228.48 s, max RSS 1963848 KiB
+exit=0

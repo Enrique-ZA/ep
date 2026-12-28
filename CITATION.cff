@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Derivation of the Standard Model Mass Spectrum from Strands, alpha, G and the Heat-Kernel Charge Cost"
+message: "If you use this preprint, Lean 4 formalization, or verification scripts, please cite it using the metadata from this file."
+type: software
+authors:
+  - given-names: Enrique
+    family-names: Nelson
+    email: enriquenelson@proton.me
+    orcid: 'https://orcid.org/0009-0003-2916-2513'
+abstract: >-
+  Preprint PDF, reproducible figures, arXiv source, C programs, 50/80-digit
+  numerical verification scripts (159 passing assertions), and three-kernel-verified
+  Lean 4 formalization (125 YMEP modules + 6 ported companion mesh modules,
+  1,194 cited declarations verified across Lean 4.36.0-rc2, nanoda, and
+  con-leche --verified) accompanying the topological mass spectrum derivation
+  from strands, alpha, G, and the Yang-Mills heat-kernel charge cost.
+keywords:
+  - particle mass spectrum
+  - Standard Model
+  - knot topology
+  - heat-kernel charge cost
+  - neutrino masses
+  - Lean 4 formal verification
+license: MIT
+repository-code: "https://github.com/Enrique-ZA/ep"
+version: v1.0.0
+date-released: '2026-12-26'

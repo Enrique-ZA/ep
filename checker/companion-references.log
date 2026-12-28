@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "source_modules": 6,
+  "public_theorems_type_axiom_checked": 149,
+  "allowed_source_edits": "FundamentalGroup.fromPath adapter and congruence lambda only",
+  "standard_axioms_only": true
+}

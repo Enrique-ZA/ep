@@ -1,0 +1,19 @@
+name = "YMEP"
+version = "0.1.0"
+defaultTargets = ["YMEP", "CompanionMesh"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "9d581dfff2e41de989072ea63abf3daf69311520"
+
+[[lean_lib]]
+name = "YMEP"
+weakLeanArgs = ["-j1", "-DElab.async=false"]
+
+# Minimal source port of the companion framing closure, checked by EP's Lean.
+[[lean_lib]]
+name = "CompanionMesh"
+roots = ["proofs.mesh_framed_cycle"]
+globs = ["proofs.+"]
+weakLeanArgs = ["-j1", "-DElab.async=false"]
