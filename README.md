@@ -1,5 +1,8 @@
 # Derivation of the Standard Model Mass Spectrum from Strands, $\alpha$, $G$ and the Heat-Kernel Charge Cost
 
+[![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25713191.svg)](https://doi.org/10.5281/zenodo.25713191)
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25713013.svg)](https://doi.org/10.5281/zenodo.25713013)
+
 Companion archive for **Enrique Nelson** (2026), containing the single-column preprint PDF, canonical manuscript source, reproducible figures, self-contained arXiv LaTeX source, high-precision numerical verification scripts, computational C programs, and the three-kernel-verified Lean 4 formalization.
 
 ## Repository Contents
@@ -57,5 +60,5 @@ This paper cites the standalone companion formalization:
 
 Use GitHub's **Cite this repository** button (backed by `CITATION.cff`), or cite the archived Zenodo DOIs once published:
 
-- **Preprint (CC BY 4.0):** *TBD — record Zenodo Preprint DOI after publishing*
-- **Software archive (v1.0.0, MIT):** *TBD — record Zenodo version DOI (and concept DOI for all versions) after GitHub release*
+- **Preprint (CC BY 4.0, all versions):** [10.5281/zenodo.25713191](https://doi.org/10.5281/zenodo.25713191)
+- **Software archive (MIT, all versions):** [10.5281/zenodo.25713013](https://doi.org/10.5281/zenodo.25713013)
